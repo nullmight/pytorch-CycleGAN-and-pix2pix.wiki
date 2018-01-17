@@ -41,8 +41,7 @@ Which file types are not supported?
 Which file types had errors? ...
 
 ## Errors
-
-The command "docker run --volume=$(pwd):/app --workdir=/app coala/base:0.9 /bin/bash -c "coala-quickstart --ci; printf '# Quickstart generated .coafile: '; cat .coafile | curl -F 'clbin=<-' https://clbin.com 2>/dev/null; cat .coafile; echo '# End of .coafile'; coala --ci"
+https://pastebin.com/puzRGWTy
 
 ## Auto-fixes
 
